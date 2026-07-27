@@ -50,9 +50,8 @@
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
     <g transform="translate(76 68)">
       <g transform="translate(0 2)">
-        <rect x="0" y="0" width="78" height="30" rx="15" fill="#dbeafe" fill-opacity=".12" stroke="#93c5fd" stroke-opacity=".36"/>
-        <circle cx="17" cy="15" r="4" fill="#5eead4"/>
-        <text x="30" y="20" font-size="13" font-weight="700" letter-spacing="1.6" fill="#dbeafe">BENCHMARK</text>
+        <circle cx="5" cy="15" r="4" fill="#5eead4"/>
+        <text x="17" y="20" font-size="13" font-weight="700" letter-spacing="1.6" fill="#dbeafe">BENCHMARK</text>
       </g>
 
       <text x="0" y="112" font-size="92" font-weight="850" letter-spacing="8" fill="url(#titleFill)">MATI</text>
