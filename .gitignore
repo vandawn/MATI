@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Experiment artifacts
+*.err
+*.out
+*.log
+checkpoints/
+outputs/
+wandb/
+
+# Local source images are not redistributed
+data/**/image/
+images/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
