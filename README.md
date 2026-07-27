@@ -147,18 +147,18 @@ MATI evaluates exact set recovery, partial overlap, chance-corrected selection q
 | **Chance-normalized F1 (nF1)** | Above-chance selection quality after accounting for candidate and target-set sizes |
 | **Parse Success (P)** | Compliance with the required structured output format |
 
-For an episode with candidate count \(C_i\), gold-set size \(g_i\), and predicted-set size \(K_i\), MATI computes:
+For an episode with candidate count $C_i$, gold-set size $g_i$, and predicted-set size $K_i$, MATI computes:
 
-$$
+```math
 \mathrm{F1}_{\mathrm{rand},i}
 =
-\frac{2K_i g_i}{C_i(K_i+g_i)},
+\frac{2 K_i g_i}{C_i (K_i + g_i)},
 \qquad
 \mathrm{nF1}_i
 =
-\frac{\mathrm{F1}_i-\mathrm{F1}_{\mathrm{rand},i}}
-{1-\mathrm{F1}_{\mathrm{rand},i}}.
-$$
+\frac{\mathrm{F1}_i - \mathrm{F1}_{\mathrm{rand},i}}
+{1 - \mathrm{F1}_{\mathrm{rand},i}}.
+```
 
 This maps perfect selection to 1, chance-level selection to 0, and below-chance performance to negative values. Stage-wise scores are reported separately for HA, RI, and TR.
 
