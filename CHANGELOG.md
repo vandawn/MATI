@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.0 (unreleased)
+## v1.0 (2026-12-15)
 
 The data are those the paper was evaluated on. Known data problems were left unchanged. Fixed:
 

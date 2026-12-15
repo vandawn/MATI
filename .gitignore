@@ -4,6 +4,7 @@ image/
 # MATI-Full is distributed as a GitHub Release asset
 data/MATI-Full/
 MATI-Full-*.tar.gz
+MATI-Full-*.tar.gz.sha256
 
 # Local outputs
 outputs/
