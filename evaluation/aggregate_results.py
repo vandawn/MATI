@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
-"""Aggregate MATI evaluation summaries into a compact CSV leaderboard."""
+"""Collect evaluate.py summaries into one Table 2-style CSV and print a Markdown table.
 
+Columns: rF1, nF1, EM, MiF1, Parse, rHA, nHA, rRI, nRI, rTR, nTR, in percent. The CSV has four decimals and the
+printed Markdown table one decimal, both rounded half-up from the exact value. Rows keep the order given on the
+command line.
+
+    python evaluation/aggregate_results.py outputs/*/metrics.json --output outputs/leaderboard.csv
+"""
 from __future__ import annotations
 
 import argparse
@@ -8,126 +14,47 @@ import csv
 import json
 import sys
 from pathlib import Path
-from typing import Any
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from mati_eval import TABLE2_COLUMNS  # noqa: E402
 
 
-METRICS = ("rF1", "nF1", "EM", "MiF1", "Parse")
-
-
-def load_summary(path: Path) -> dict[str, Any]:
-    with path.open("r", encoding="utf-8") as handle:
-        summary = json.load(handle)
-    if not isinstance(summary, dict):
-        raise ValueError(f"{path}: expected a JSON object")
-    return summary
-
-
-def model_name(path: Path, summary: dict[str, Any]) -> str:
-    for key in ("model", "model_name", "model_id"):
-        value = summary.get(key)
-        if isinstance(value, str) and value.strip():
-            return value.strip()
-    if path.parent.name and path.parent.name.lower() not in {"outputs", "results"}:
-        return path.parent.name
-    return path.stem
-
-
-def percentage(summary: dict[str, Any], key: str, path: Path) -> float:
-    percent = summary.get("percent")
-    if isinstance(percent, dict):
-        value = percent.get(key)
-        if isinstance(value, (int, float)):
-            return float(value)
-
-    raw_keys = {
-        "rF1": "raw_f1",
-        "nF1": "chance_normalized_f1",
-        "EM": "set_exact_match",
-        "MiF1": "micro_f1",
-        "Parse": "parse_success",
-    }
-    value = summary.get(raw_keys[key])
-    if isinstance(value, (int, float)):
-        return 100.0 * float(value)
-    raise ValueError(f"{path}: missing metric {key}")
-
-
-def result_row(path: Path) -> dict[str, str | int | float]:
-    summary = load_summary(path)
-    records = summary.get("records")
-    if not isinstance(records, int) or records < 0:
-        raise ValueError(f"{path}: missing or invalid records count")
-
-    row: dict[str, str | int | float] = {
-        "Model": model_name(path, summary),
-        "Records": records,
-    }
-    for key in METRICS:
-        row[key] = percentage(summary, key, path)
-    return row
-
-
-def markdown_table(rows: list[dict[str, str | int | float]]) -> str:
-    lines = [
-        "| Model | Records | rF1 | nF1 | EM | MiF1 | Parse |",
-        "|:--|--:|--:|--:|--:|--:|--:|",
-    ]
-    for row in rows:
-        escaped_name = str(row["Model"]).replace("|", "\\|")
-        lines.append(
-            f"| {escaped_name} | {row['Records']} | "
-            f"{row['rF1']:.2f} | {row['nF1']:.2f} | "
-            f"{row['EM']:.2f} | {row['MiF1']:.2f} | "
-            f"{row['Parse']:.2f} |"
-        )
-    return "\n".join(lines)
+def load(path: Path) -> dict:
+    s = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(s, dict) or "percent_4dp" not in s:
+        raise ValueError(f"{path}: not an evaluate.py summary")
+    return s
 
 
 def main() -> int:
-    project_root = Path(__file__).resolve().parents[1]
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "summaries",
-        type=Path,
-        nargs="+",
-        help="JSON summaries created by evaluation/evaluate.py",
-    )
-    parser.add_argument(
-        "--output",
-        type=Path,
-        default=project_root / "outputs" / "leaderboard.csv",
-        help="Destination CSV",
-    )
-    args = parser.parse_args()
-
+    root = Path(__file__).resolve().parents[1]
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("summaries", type=Path, nargs="+")
+    ap.add_argument("--output", type=Path, default=root / "outputs" / "leaderboard.csv")
+    args = ap.parse_args()
     try:
-        rows = [result_row(path.resolve()) for path in args.summaries]
-        names = [str(row["Model"]) for row in rows]
+        rows, short = [], []
+        for p in args.summaries:
+            s = load(p)
+            rows.append({"Model": s["model"], "Records": s["records"],
+                         **{c: s["percent_4dp"][c] for c in TABLE2_COLUMNS}})
+            short.append(s["percent_1dp"])
+        names = [r["Model"] for r in rows]
         if len(names) != len(set(names)):
-            raise ValueError(
-                "model names must be unique; add a 'model' field to each summary"
-            )
-        rows.sort(
-            key=lambda row: (
-                float(row["nF1"]),
-                float(row["rF1"]),
-                float(row["EM"]),
-            ),
-            reverse=True,
-        )
-
-        output = args.output.resolve()
-        output.parent.mkdir(parents=True, exist_ok=True)
-        fields = ["Model", "Records", *METRICS]
-        with output.open("w", encoding="utf-8", newline="") as handle:
-            writer = csv.DictWriter(handle, fieldnames=fields)
-            writer.writeheader()
-            writer.writerows(rows)
+            raise ValueError("model names must be unique; pass --model to evaluate.py")
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        with args.output.open("w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=["Model", "Records", *TABLE2_COLUMNS])
+            w.writeheader()
+            w.writerows(rows)
     except (OSError, ValueError, json.JSONDecodeError) as exc:
         print(f"Aggregation failed: {exc}", file=sys.stderr)
         return 1
-
-    print(markdown_table(rows))
+    print("| Model | N | " + " | ".join(TABLE2_COLUMNS) + " |")
+    print("|:--|--:|" + "--:|" * len(TABLE2_COLUMNS))
+    for r, one in zip(rows, short):
+        print(f"| {str(r['Model']).replace('|', '/')} | {r['Records']} | "
+              + " | ".join(one[c] for c in TABLE2_COLUMNS) + " |")
     print(f"\nWrote {len(rows)} row(s) to {args.output}")
     return 0
 

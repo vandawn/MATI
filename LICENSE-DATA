@@ -1,0 +1,36 @@
+MATI annotation data license
+
+The MATI episode annotations are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Copyright (c) 2027 The MATI authors
+
+What this license covers
+  The annotations created for MATI in data/:
+  - the episode records (world models, support and query cases with their
+    pseudonymized entity names and visible text facts, candidate hypotheses,
+    prompts);
+  - the labels (gold hypotheses, candidate stages, difficulty);
+  - the stage views and supervised files;
+  - data/image_manifest.jsonl;
+  - splits/;
+  - the human audit annotations in audit/.
+
+What this license does not cover
+  Third-party material in or behind these files remains under the terms set by
+  its owners. No rights to it are granted here:
+  - images (not redistributed by MATI);
+  - source dataset annotations, class names, boxes and file paths;
+  - taxonomic and trait data from the resources listed in docs/sources.md.
+
+  Several source datasets allow non-commercial research use only. Before using
+  MATI, check and follow the terms of each source (docs/sources.md,
+  docs/IMAGES.md).
+
+Attribution
+  Please cite the MATI paper (CITATION.cff) and the source datasets you use.
+
+Code
+  The code in this repository is licensed separately under the MIT License
+  (LICENSE).

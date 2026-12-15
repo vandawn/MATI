@@ -1,0 +1,26 @@
+model,setting,episodes_scored,failed_requests,rF1,nF1,EM,MiF1,Parse,rHA,nHA,rRI,nRI,rTR,nTR,paper,run
+InternVL3.5-8B,zero-shot,8824,0,48.9684,23.6035,1.4506,48.7438,99.9773,28.7930,7.0515,76.9092,4.3971,29.8159,10.1589,not printed in the paper,zero-shot run of Table 2
+InternVL3.5-8B,3-shot,8821,0,43.4067,12.2331,0.2607,43.2759,100.0000,27.4912,1.3965,73.0492,4.1549,27.0812,1.1891,not printed in the paper,3shot_text_demos
+InternVL3.5-8B,5-shot,8819,0,42.5999,16.1526,0.2154,42.5090,100.0000,23.2309,-0.3300,73.1073,4.2408,24.7572,1.2224,not printed in the paper,5shot_text_demos
+InternVL3.5-8B,CoT,8824,0,46.4114,21.0635,0.7026,46.6502,100.0000,25.9398,6.5444,73.9404,4.2747,28.4129,8.3801,not printed in the paper,zero_shot_cot
+InternVL3.5-8B,5-shot CoT,8819,0,43.7720,15.2451,0.3288,43.8416,100.0000,25.8127,0.3196,74.6834,4.2352,25.3446,1.2773,not printed in the paper,5shot_cot_text_demos
+Qwen3-VL-8B,zero-shot,8824,0,48.1432,18.5614,0.6346,41.5000,97.0762,38.0512,13.6629,73.2736,4.1534,36.9013,15.0901,not printed in the paper,zero-shot run of Table 2
+Qwen3-VL-8B,3-shot,8821,0,44.5495,12.9169,0.2267,44.4842,99.9887,32.6709,4.0795,72.9169,4.2115,26.5416,3.1057,not printed in the paper,3shot_text_demos
+Qwen3-VL-8B,5-shot,8771,48,48.4341,19.2351,0.4104,48.6819,100.0000,30.2732,2.9384,82.2559,4.6517,25.5516,1.6399,not printed in the paper,5shot_text_demos
+Qwen3-VL-8B,CoT,8815,9,49.9701,25.8381,1.0891,49.0685,90.9699,37.9342,18.7893,70.0076,4.1066,38.4459,20.1829,not printed in the paper,zero_shot_cot
+Qwen3-VL-8B,5-shot CoT,8772,47,44.0100,16.1801,0.3876,43.8344,98.8486,28.8046,4.6371,72.7048,3.9501,26.1937,2.3466,not printed in the paper,5shot_cot_text_demos
+Molmo2-8B,zero-shot,8824,0,46.6853,22.7194,0.7593,46.7643,100.0000,28.8554,9.0628,73.5834,4.1761,27.5140,8.1316,not printed in the paper,zero-shot run of Table 2
+Molmo2-8B,3-shot,8821,0,44.0129,15.1805,0.4648,43.8373,100.0000,29.2208,3.6779,73.4025,4.1379,26.3217,2.6159,not printed in the paper,3shot_text_demos
+Molmo2-8B,5-shot,8819,0,46.6183,20.7627,1.0772,46.8111,100.0000,25.1786,1.7920,79.3873,5.3509,25.0293,1.3945,not printed in the paper,5shot_text_demos
+Molmo2-8B,CoT,8824,0,44.0263,20.9345,0.4533,44.3561,99.9660,25.3197,6.9192,71.4019,4.1228,22.1664,4.5615,not printed in the paper,zero_shot_cot
+Molmo2-8B,5-shot CoT,8819,0,43.7061,17.6542,0.2948,43.7663,100.0000,24.7447,1.6182,74.3565,4.5617,24.9272,1.4405,not printed in the paper,5shot_cot_text_demos
+Gemma3-12B,zero-shot,8824,0,45.9120,17.4496,1.0426,44.7281,99.6147,29.1370,5.0657,75.6513,5.0034,29.7539,5.4836,not printed in the paper,zero-shot run of Table 2
+Gemma3-12B,3-shot,8821,0,43.9690,14.8483,0.3628,43.8149,99.8640,27.0410,0.2811,76.2914,5.7975,25.0690,1.3357,not printed in the paper,3shot_text_demos
+Gemma3-12B,5-shot,8819,0,46.7809,20.3530,1.4741,46.7699,99.8299,24.6813,-0.0437,81.5920,6.1050,25.1918,1.7046,not printed in the paper,5shot_text_demos
+Gemma3-12B,CoT,8824,0,44.6163,19.1917,0.5553,44.4441,99.8980,24.6117,4.9524,73.0659,4.3404,27.0696,4.0089,not printed in the paper,zero_shot_cot
+Gemma3-12B,5-shot CoT,8819,0,43.8298,17.1491,0.7257,43.7124,100.0000,24.4037,0.2951,75.9988,5.3226,24.8176,1.0874,not printed in the paper,5shot_cot_text_demos
+LLaVA-OV-1.5-8B,zero-shot,8824,0,44.8445,17.2380,0.1813,45.2943,100.0000,24.9844,2.6494,73.5796,4.2600,23.5978,2.9516,not printed in the paper,zero-shot run of Table 2
+LLaVA-OV-1.5-8B,3-shot,8821,0,43.4944,13.0154,0.0907,43.3487,100.0000,28.4726,0.8827,72.8905,4.1889,25.7681,2.3671,not printed in the paper,3shot_text_demos
+LLaVA-OV-1.5-8B,5-shot,8819,0,43.6517,16.7229,0.4195,43.6273,100.0000,24.3089,0.0918,73.8024,4.3089,24.8516,1.7064,not printed in the paper,5shot_text_demos
+LLaVA-OV-1.5-8B,CoT,8824,0,44.2951,20.4806,0.0907,44.7352,99.9433,15.2849,1.1632,73.9234,4.2146,19.5092,2.0978,not printed in the paper,zero_shot_cot
+LLaVA-OV-1.5-8B,5-shot CoT,8819,0,43.1831,16.4731,0.5443,43.1692,100.0000,24.0552,0.3762,73.2604,4.2125,25.0379,1.5478,not printed in the paper,5shot_cot_text_demos

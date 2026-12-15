@@ -1,0 +1,13 @@
+input,model,stage,nF1,nF1_paper
+Pseudonymized (standard),Qwen3-VL-8B,HA,12.1765,12.2
+Support labels revealed,Qwen3-VL-8B,HA,95.4797,95.5
+Text only (no images),Qwen3-VL-8B,HA,1.9924,2.0
+Text only (no images),Qwen3-VL-8B,TR,1.5879,1.6
+Pseudonymized (standard),Molmo2-8B,HA,7.8659,7.9
+Support labels revealed,Molmo2-8B,HA,91.6708,91.7
+Text only (no images),Molmo2-8B,HA,-0.2964,-0.3
+Text only (no images),Molmo2-8B,TR,3.4545,3.5
+Pseudonymized (standard),Gemma3-12B,HA,4.5475,4.5
+Support labels revealed,Gemma3-12B,HA,85.4297,85.4
+Text only (no images),Gemma3-12B,HA,0.3597,0.4
+Text only (no images),Gemma3-12B,TR,-1.4509,-1.5

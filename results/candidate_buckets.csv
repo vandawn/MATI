@@ -1,0 +1,9 @@
+models,bucket,episodes,rF1,rF1_paper,F1_rand,F1_rand_paper,nF1,nF1_paper
+8 models (Table 2 MATI-Full without Gemma3-12B),≤ 10 cand.,3400,57.2423,57.2,49.7570,49.8,12.7612,12.8
+8 models (Table 2 MATI-Full without Gemma3-12B),11–15 cand.,1412,45.5894,,31.8981,,19.6644,
+8 models (Table 2 MATI-Full without Gemma3-12B),16–25 cand.,1794,40.8087,,19.9298,,25.8295,
+8 models (Table 2 MATI-Full without Gemma3-12B),≥ 26 cand.,2218,35.4329,35.4,10.2376,10.2,27.9316,27.9
+9 models (all Table 2 MATI-Full models),≤ 10 cand.,3400,57.2166,,49.9116,,12.4828,
+9 models (all Table 2 MATI-Full models),11–15 cand.,1412,45.6259,,32.1102,,19.4666,
+9 models (all Table 2 MATI-Full models),16–25 cand.,1794,40.7403,,20.2604,,25.4144,
+9 models (all Table 2 MATI-Full models),≥ 26 cand.,2218,35.2203,,10.4089,,27.5442,

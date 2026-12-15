@@ -1,0 +1,88 @@
+{
+  "schema_version": "MATI_POSTTRAINING_PHASE1_V1",
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.1,
+    "test": 0.2
+  },
+  "method": "domain-stratified deterministic allocation of overlap-connected stable world-model SHA-256 groups",
+  "stable_world_signature": "sha256(canonical JSON of world_model_structured with sort_keys=True, separators=(',', ':'), ensure_ascii=False)",
+  "item_id_prefixes_used_for_split": false,
+  "counts": {
+    "train": 6164,
+    "validation": 918,
+    "test": 1742
+  },
+  "source_sha256": {
+    "MATI-Full combined model_inputs (orig, before the prompt-field update)": "f6cf1678af9ad16d7213b2cca5494d4a8cfdb1e09398e6c3a1e5d0ecfd3e920f",
+    "MATI-Full combined labels (orig)": "f3b7cbb29efe14fef0efdb322201927024d92fa4d7f9029c75af0a25efb17da6"
+  },
+  "files": {
+    "train": "splits/posttraining/train.txt",
+    "validation": "splits/posttraining/val.txt",
+    "test": "splits/posttraining/test.txt"
+  },
+  "group_details": {
+    "world_signature_count": 384,
+    "overlap_connected_group_count": 384,
+    "max_group_size": 40,
+    "group_allocations_by_domain": {
+      "aircraft": {
+        "train": 5,
+        "validation": 1,
+        "test": 1
+      },
+      "butterfly": {
+        "train": 8,
+        "validation": 1,
+        "test": 3
+      },
+      "cars1000": {
+        "train": 79,
+        "validation": 11,
+        "test": 23
+      },
+      "compcars": {
+        "train": 46,
+        "validation": 7,
+        "test": 13
+      },
+      "cub": {
+        "train": 26,
+        "validation": 4,
+        "test": 7
+      },
+      "dog": {
+        "train": 5,
+        "validation": 1,
+        "test": 1
+      },
+      "fashion": {
+        "train": 4,
+        "validation": 1,
+        "test": 1
+      },
+      "fish": {
+        "train": 11,
+        "validation": 2,
+        "test": 3
+      },
+      "leafsnap": {
+        "train": 25,
+        "validation": 3,
+        "test": 7
+      },
+      "nabirds": {
+        "train": 26,
+        "validation": 4,
+        "test": 7
+      },
+      "plantnet300k": {
+        "train": 33,
+        "validation": 5,
+        "test": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+row,setting,rF1,rF1_paper,nF1,nF1_paper,best_rF1,best_rF1_paper,best_nF1,best_nF1_paper,note
+Overall,Full,47.1603,47.2,20.5306,20.5,Full,Full,Full,Full,
+Overall,Image,46.9212,46.9,17.5933,17.6,Full,Full,Full,Full,
+Overall,Text,43.3366,43.3,12.2886,12.3,Full,Full,Full,Full,
+HA,Full,30.1710,30.2,8.1066,8.1,Image,Image,Image,Image,
+HA,Image,35.4037,35.4,10.5572,10.6,Image,Image,Image,Image,
+HA,Text,24.9797,25.0,0.0339,0.0,Image,Image,Image,Image,
+RI,Full,74.3365,74.3,4.2467,4.2,Text,Text,Text,Text,
+RI,Image,68.8099,68.8,3.8149,3.8,Text,Text,Text,Text,
+RI,Text,74.3923,74.4,4.4430,4.4,Text,Text,Text,Text,
+TR,Full,29.4572,29.5,9.0831,9.1,Image,Image,Image,Image,
+TR,Image,34.3674,34.4,12.0292,12.0,Image,Image,Image,Image,
+TR,Text,23.8644,23.9,0.1767,0.2,Image,Image,Image,Image,
+≤ 10 cand.,Full,57.7137,57.7,11.6727,11.7,Image,Image,Full,Full,
+≤ 10 cand.,Image,59.2914,59.3,9.2826,9.3,Image,Image,Full,Full,
+≤ 10 cand.,Text,54.4053,54.4,0.2393,0.2,Image,Image,Full,Full,
+11–15 cand.,Full,45.9763,46.0,20.4832,20.5,Image,Image,Full,Full,
+11–15 cand.,Image,46.5902,46.6,18.8009,18.8,Image,Image,Full,Full,
+11–15 cand.,Text,42.1378,42.1,14.0044,14.0,Image,Image,Full,Full,
+16–25 cand.,Full,41.5933,41.6,27.0621,27.1,Full,Full,Full,Full,
+16–25 cand.,Image,41.1982,41.2,24.2488,24.2,Full,Full,Full,Full,
+16–25 cand.,Text,36.6968,36.7,19.3301,19.3,Full,Full,Full,Full,
+≥ 26 cand.,Full,36.2395,36.2,28.8561,28.9,Full,Full,Full,Full,
+≥ 26 cand.,Image,32.7984,32.8,24.1809,24.2,Full,Full,Full,Full,
+≥ 26 cand.,Text,32.5027,32.5,23.9715,24.0,Full,Full,Full,Full,
+Domain winners,Full,4,4,7,7,Image,Image,Full,Full,count of domains (11) or models (4) where the setting is best; a tie counts for none
+Domain winners,Image,6,6,2,2,Image,Image,Full,Full,count of domains (11) or models (4) where the setting is best; a tie counts for none
+Domain winners,Text,1,1,2,2,Image,Image,Full,Full,count of domains (11) or models (4) where the setting is best; a tie counts for none
+Model winners,Full,2,2,3,3,Tie,Tie,Full,Full,count of domains (11) or models (4) where the setting is best; a tie counts for none
+Model winners,Image,2,2,1,1,Tie,Tie,Full,Full,count of domains (11) or models (4) where the setting is best; a tie counts for none
+Model winners,Text,0,0,0,0,Tie,Tie,Full,Full,count of domains (11) or models (4) where the setting is best; a tie counts for none

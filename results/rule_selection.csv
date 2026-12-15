@@ -1,0 +1,11 @@
+quantity,value,paper
+"Stated rules selected, mean over models",96.7462,96.7
+"Stated rules selected, lowest model",83.6000,83.6
+"Stated rules selected, highest model",99.5000,99.5
+"Visible-trait rules selected, mean over models",12.0501,12.1
+"Visible-trait rules selected, lowest model",2.9691,3.0
+"Visible-trait rules selected, highest model",22.0903,22.1
+"All gold rules selected, mean over models",58.0306,58.0
+"Two-rule pools where exactly one rule is chosen, mean over models",88.6899,88.7
+"Spearman rho, visible-trait selection rate vs HA nF1 (13 models)",0.3901,0.39
+"Spearman rho, HA nF1 vs TR nF1 (13 models)",0.9451,0.95

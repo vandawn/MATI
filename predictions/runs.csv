@@ -1,0 +1,23 @@
+dataset,panel,model,file,records,model_id,bytes,sha256
+MATI-Full,"MATI-Full, open-source VLMs",Qwen3-VL-32B,MATI-Full/qwen3_vl_32b_instruct.jsonl,8824,Qwen/Qwen3-VL-32B-Instruct,2710425,75f018f2fe705f41d16ac5ef363ca5f41506fe8920c1c523f5224a66cdc9c855
+MATI-Full,"MATI-Full, open-source VLMs",InternVL3.5-8B,MATI-Full/internvl3_5_8b.jsonl,8824,OpenGVLab/InternVL3_5-8B,2886721,b202fc06fb3037fc6c85fcc290a4e3f97fe4a533669af5eafc1304ff4a2e813c
+MATI-Full,"MATI-Full, open-source VLMs",Qwen3-VL-8B,MATI-Full/qwen3_vl_8b.jsonl,8824,Qwen/Qwen3-VL-8B-Instruct,3280641,d965d18dcfcc2d3c8a32b4a2c37a4f3a39382f44b696177cfda7069421c855b7
+MATI-Full,"MATI-Full, open-source VLMs",Molmo2-8B,MATI-Full/molmo2_8b.jsonl,8824,allenai/Molmo2-8B,2707750,0c9552ea85c6237e849650c10b0c27d163d9e7401c1218af6f088861247e92ef
+MATI-Full,"MATI-Full, open-source VLMs",Gemma3-12B,MATI-Full/gemma3_12b_it.jsonl,8824,google/gemma-3-12b-it,3036564,aeb131e19e41d9ef691a8974505c8c5080e7ee3bab22fb3bed600544884a5fcb
+MATI-Full,"MATI-Full, open-source VLMs",Gemma3-27B,MATI-Full/gemma3_27b_it.jsonl,8824,google/gemma-3-27b-it,2825840,10b400aba5a43aebd1698f8e19a855144ae87b2372ba492d9de2222b54c2c842
+MATI-Full,"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,MATI-Full/llava_ov_1_5_8b.jsonl,8824,lmms-lab/LLaVA-OneVision-1.5-8B-Instruct,2856688,14779112bff8e69b426b50a00641c2362e84923efa1dc7cf171c5c129a886824
+MATI-Full,"MATI-Full, open-source VLMs",Mistral-Small-3.2,MATI-Full/mistral_small_3_2_vllm.jsonl,8824,mistralai/Mistral-Small-3.2-24B-Instruct-2506,2999008,7ec5b05e39e1b1ff5dbc196f6c7fed6a8a5d5af5e303ef929d43d4e017828664
+MATI-Full,"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,MATI-Full/llava_next_mistral_7b.jsonl,8824,llava-hf/llava-v1.6-mistral-7b-hf,2919408,7c1bf0d04ede1588e4b5b41d4ab661aa29b4422dd8a8adf4a839d2a7d04c4e6e
+MATI-1K,"MATI-1K, API VLMs",Gemini 3.5 Flash,MATI-1K/google_gemini_35_flash.jsonl,1000,gemini-3.5-flash,371368,784ab8bf0f7dfffc5b83b58f055bc3b4e9fc4db917867554d08ab9a8b456f996
+MATI-1K,"MATI-1K, API VLMs",Claude Opus 4.7,MATI-1K/anthropic_claude_opus_47.jsonl,1000,claude-opus-4-7,307308,4af52fb010ce61d0b450e822cc63009e2e9731166f1bb65da4ff2dc999bbb2a0
+MATI-1K,"MATI-1K, API VLMs",GPT-5.5,MATI-1K/openai_gpt55.jsonl,1000,gpt-5.5,298689,10ccfe52cc139c2f76b0a23a904ebdfb6d4a519538e83ba604262f88f72ab4fe
+MATI-1K,"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,MATI-1K/google_gemini_31_flash_lite.jsonl,1000,gemini-3.1-flash-lite,314460,6c6ae4b4d4dbceb7692539d19ade3f10ddf6d640bf2e5316a39015d63bd0158e
+MATI-1K,"MATI-1K, API VLMs",Qwen3.6-Plus,MATI-1K/alibaba_qwen36_plus.jsonl,1000,qwen3.6-plus,332928,82a6048f9c5a668dfefd04bc51a43d5b3f48a66fff22cb0e8bc41b5aa851fd88
+MATI-1K,"MATI-1K, API VLMs",Qwen3.6-Flash,MATI-1K/alibaba_qwen36_flash.jsonl,1000,qwen3.6-flash,375723,f693ff625df8c4ef9066c8ac8908bfc55fc9e075e523f66f89e8edeb8069c79e
+MATI-1K,"MATI-1K, API VLMs",GPT-5.4 mini,MATI-1K/openai_gpt54_mini.jsonl,1000,gpt-5.4-mini,296630,487095d563c028ffbdc4b1a1b07edc820b4a8a25e8e0ace02fb1a366963df278
+MATI-1K,"MATI-1K, API VLMs",Claude Haiku 4.5,MATI-1K/anthropic_claude_haiku_45.jsonl,1000,claude-haiku-4-5-20251001,334585,7132da7d4c36f52c1506d150a4b7deb571122aa757ac4a568ff87302c63bc9bc
+MATI-1K,"MATI-1K, open-source reference",InternVL3.5-8B,MATI-1K/internvl3_5_8b.jsonl,1000,OpenGVLab/InternVL3_5-8B,324731,46d2b31cde6b3ce0bc0e668f781ee00b8e30509dbdbcbe9e4384607d84b8f63e
+MATI-1K,"MATI-1K, open-source reference",Qwen3-VL-8B,MATI-1K/qwen3_vl_8b.jsonl,1000,Qwen/Qwen3-VL-8B-Instruct,364139,252f2f720168f6c769597c0200b8f11f8bfcd70cb9efafbe8e9a06b4e540bad6
+MATI-1K,"MATI-1K, open-source reference",Molmo2-8B,MATI-1K/molmo2_8b.jsonl,1000,allenai/Molmo2-8B,304809,8854194c028fd521fb9a4920bcbcf34283ad1ab4eb906ec9add7e49a2b4b0a43
+MATI-1K,"MATI-1K, open-source reference",Gemma3-12B,MATI-1K/gemma3_12b_it.jsonl,1000,google/gemma-3-12b-it,340608,bcd759f2acd7f20cd8625fc9cfd1a7d1fe2bf03ceadc235072919726a7262e88
+MATI-1K,"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,MATI-1K/llava_ov_1_5_8b.jsonl,1000,lmms-lab/LLaVA-OneVision-1.5-8B-Instruct,321416,835d112c521c8d4a06296aaa792ee51759c26f7e0ffa57f9b0508f3276db62cc

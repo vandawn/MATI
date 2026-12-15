@@ -1,0 +1,243 @@
+panel,model,metric,point,ci_low,ci_high,paper
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,rF1,52.7437,51.6362,53.8484,"52.7 [51.6, 53.8]"
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,nF1,30.8896,29.3392,32.4107,"30.9 [29.3, 32.4]"
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,EM,1.2919,0.8632,1.8051,"1.3 [0.9, 1.8]"
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,MiF1,52.5197,51.4478,53.5942,
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,Parse,100.0000,100.0000,100.0000,
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,rHA,42.6073,40.6488,44.5433,
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,nHA,24.7880,22.5034,27.1667,
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,rRI,72.7108,71.9062,73.5305,
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,nRI,4.1478,3.8164,4.5486,
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,rTR,40.1934,38.2480,42.1616,
+"MATI-Full, open-source VLMs",Qwen3-VL-32B,nTR,21.5107,19.2185,23.8247,
+"MATI-Full, open-source VLMs",InternVL3.5-8B,rF1,48.9684,47.9492,50.0005,"49.0 [47.9, 50.0]"
+"MATI-Full, open-source VLMs",InternVL3.5-8B,nF1,23.6035,22.1614,25.0315,"23.6 [22.2, 25.0]"
+"MATI-Full, open-source VLMs",InternVL3.5-8B,EM,1.4506,1.0450,1.9039,"1.5 [1.0, 1.9]"
+"MATI-Full, open-source VLMs",InternVL3.5-8B,MiF1,48.7438,47.6747,49.8102,
+"MATI-Full, open-source VLMs",InternVL3.5-8B,Parse,99.9773,99.9432,100.0000,
+"MATI-Full, open-source VLMs",InternVL3.5-8B,rHA,28.7930,26.9330,30.6206,
+"MATI-Full, open-source VLMs",InternVL3.5-8B,nHA,7.0515,5.5711,8.5126,
+"MATI-Full, open-source VLMs",InternVL3.5-8B,rRI,76.9092,75.9479,77.8692,
+"MATI-Full, open-source VLMs",InternVL3.5-8B,nRI,4.3971,4.0720,4.7942,
+"MATI-Full, open-source VLMs",InternVL3.5-8B,rTR,29.8159,27.9710,31.6696,
+"MATI-Full, open-source VLMs",InternVL3.5-8B,nTR,10.1589,8.4149,11.9549,
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,rF1,48.1432,46.8696,49.4096,"48.1 [46.9, 49.4]"
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,nF1,18.5614,17.2658,19.8463,"18.6 [17.3, 19.8]"
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,EM,0.6346,0.4184,0.8820,"0.6 [0.4, 0.9]"
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,MiF1,41.5000,39.1539,43.9064,
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,Parse,97.0762,95.9995,98.0281,
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,rHA,38.0512,36.1440,39.9067,
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,nHA,13.6629,12.0739,15.2359,
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,rRI,73.2736,72.4539,74.0896,
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,nRI,4.1534,3.8278,4.5511,
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,rTR,36.9013,35.0170,38.8164,
+"MATI-Full, open-source VLMs",Qwen3-VL-8B,nTR,15.0901,13.2066,17.0386,
+"MATI-Full, open-source VLMs",Molmo2-8B,rF1,46.6853,45.6610,47.7293,"46.7 [45.7, 47.7]"
+"MATI-Full, open-source VLMs",Molmo2-8B,nF1,22.7194,21.5017,23.9449,"22.7 [21.5, 23.9]"
+"MATI-Full, open-source VLMs",Molmo2-8B,EM,0.7593,0.5100,1.0426,"0.8 [0.5, 1.0]"
+"MATI-Full, open-source VLMs",Molmo2-8B,MiF1,46.7643,45.7154,47.8214,
+"MATI-Full, open-source VLMs",Molmo2-8B,Parse,100.0000,100.0000,100.0000,
+"MATI-Full, open-source VLMs",Molmo2-8B,rHA,28.8554,26.9798,30.7261,
+"MATI-Full, open-source VLMs",Molmo2-8B,nHA,9.0628,7.5077,10.6595,
+"MATI-Full, open-source VLMs",Molmo2-8B,rRI,73.5834,72.7461,74.4207,
+"MATI-Full, open-source VLMs",Molmo2-8B,nRI,4.1761,3.8505,4.5710,
+"MATI-Full, open-source VLMs",Molmo2-8B,rTR,27.5140,25.5269,29.4859,
+"MATI-Full, open-source VLMs",Molmo2-8B,nTR,8.1316,6.4581,9.9516,
+"MATI-Full, open-source VLMs",Gemma3-12B,rF1,45.9120,44.8300,46.9908,"45.9 [44.8, 47.0]"
+"MATI-Full, open-source VLMs",Gemma3-12B,nF1,17.4496,16.4137,18.5003,"17.4 [16.4, 18.5]"
+"MATI-Full, open-source VLMs",Gemma3-12B,EM,1.0426,0.7706,1.3373,"1.0 [0.8, 1.3]"
+"MATI-Full, open-source VLMs",Gemma3-12B,MiF1,44.7281,43.5742,45.8997,
+"MATI-Full, open-source VLMs",Gemma3-12B,Parse,99.6147,99.4662,99.7512,
+"MATI-Full, open-source VLMs",Gemma3-12B,rHA,29.1370,27.5234,30.7670,
+"MATI-Full, open-source VLMs",Gemma3-12B,nHA,5.0657,3.6985,6.4424,
+"MATI-Full, open-source VLMs",Gemma3-12B,rRI,75.6513,74.7482,76.5507,
+"MATI-Full, open-source VLMs",Gemma3-12B,nRI,5.0034,4.6181,5.4500,
+"MATI-Full, open-source VLMs",Gemma3-12B,rTR,29.7539,28.1434,31.3290,
+"MATI-Full, open-source VLMs",Gemma3-12B,nTR,5.4836,4.0830,6.9066,
+"MATI-Full, open-source VLMs",Gemma3-27B,rF1,45.0134,43.9901,46.0512,"45.0 [44.0, 46.1]"
+"MATI-Full, open-source VLMs",Gemma3-27B,nF1,19.1827,18.1515,20.2157,"19.2 [18.2, 20.2]"
+"MATI-Full, open-source VLMs",Gemma3-27B,EM,0.9406,0.6784,1.2381,"0.9 [0.7, 1.2]"
+"MATI-Full, open-source VLMs",Gemma3-27B,MiF1,44.0734,42.9600,45.1944,
+"MATI-Full, open-source VLMs",Gemma3-27B,Parse,99.8413,99.7280,99.9322,
+"MATI-Full, open-source VLMs",Gemma3-27B,rHA,27.8945,26.2769,29.5000,
+"MATI-Full, open-source VLMs",Gemma3-27B,nHA,4.8967,3.4258,6.3864,
+"MATI-Full, open-source VLMs",Gemma3-27B,rRI,74.3011,73.4590,75.1473,
+"MATI-Full, open-source VLMs",Gemma3-27B,nRI,4.2724,3.9641,4.6585,
+"MATI-Full, open-source VLMs",Gemma3-27B,rTR,28.4602,26.7325,30.1860,
+"MATI-Full, open-source VLMs",Gemma3-27B,nTR,6.4283,4.8779,7.9865,
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,rF1,44.8445,43.9733,45.7279,"44.8 [44.0, 45.7]"
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,nF1,17.2380,15.8887,18.5572,"17.2 [15.9, 18.6]"
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,EM,0.1813,0.0907,0.2833,"0.2 [0.1, 0.3]"
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,MiF1,45.2943,44.3755,46.2228,
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,Parse,100.0000,100.0000,100.0000,
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,rHA,24.9844,23.2930,26.6801,
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,nHA,2.6494,1.6962,3.5541,
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,rRI,73.5796,72.7542,74.3937,
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,nRI,4.2600,3.9414,4.6518,
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,rTR,23.5978,21.8437,25.3573,
+"MATI-Full, open-source VLMs",LLaVA-OV-1.5-8B,nTR,2.9516,1.8174,4.1048,
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,rF1,44.7690,43.8143,45.7430,"44.8 [43.8, 45.7]"
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,nF1,18.4346,17.3612,19.5053,"18.4 [17.4, 19.5]"
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,EM,1.0313,0.7317,1.3826,"1.0 [0.7, 1.4]"
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,MiF1,44.6539,43.6729,45.6435,
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,Parse,99.9773,99.9432,100.0000,
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,rHA,29.7682,28.0651,31.4929,
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,nHA,7.5784,6.0317,9.2008,
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,rRI,71.6266,70.6383,72.5958,
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,nRI,4.3914,4.0720,4.7947,
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,rTR,26.4148,24.8710,27.9789,
+"MATI-Full, open-source VLMs",Mistral-Small-3.2,nTR,2.3534,1.0211,3.6817,
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,rF1,41.2686,40.0137,42.5333,"41.3 [40.0, 42.5]"
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,nF1,12.0588,11.1293,12.9696,"12.1 [11.1, 13.0]"
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,EM,0.6233,0.4306,0.8292,"0.6 [0.4, 0.8]"
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,MiF1,41.5856,40.3485,42.8317,
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,Parse,100.0000,100.0000,100.0000,
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,rHA,23.2935,21.7146,24.8755,
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,nHA,-0.6998,-1.6585,0.2844,
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,rRI,67.5257,66.2020,68.8025,
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,nRI,3.8951,3.6063,4.2306,
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,rTR,23.6108,21.9979,25.2717,
+"MATI-Full, open-source VLMs",LLaVA-Next-Mistral-7B,nTR,-0.3977,-1.6015,0.8123,
+"MATI-1K, API VLMs",Gemini 3.5 Flash,rF1,71.7311,69.8422,73.5522,"71.7 [69.8, 73.6]"
+"MATI-1K, API VLMs",Gemini 3.5 Flash,nF1,59.4154,56.6169,62.1151,"59.4 [56.6, 62.1]"
+"MATI-1K, API VLMs",Gemini 3.5 Flash,EM,12.9000,10.0926,15.8052,"12.9 [10.1, 15.8]"
+"MATI-1K, API VLMs",Gemini 3.5 Flash,MiF1,72.6077,70.7929,74.3713,
+"MATI-1K, API VLMs",Gemini 3.5 Flash,Parse,98.7000,98.0432,99.2965,
+"MATI-1K, API VLMs",Gemini 3.5 Flash,rHA,74.0500,71.0130,76.9418,
+"MATI-1K, API VLMs",Gemini 3.5 Flash,nHA,66.4362,62.4745,70.2552,
+"MATI-1K, API VLMs",Gemini 3.5 Flash,rRI,65.7667,63.5094,68.0430,
+"MATI-1K, API VLMs",Gemini 3.5 Flash,nRI,5.6500,4.6109,6.7289,
+"MATI-1K, API VLMs",Gemini 3.5 Flash,rTR,73.2000,70.0099,76.2897,
+"MATI-1K, API VLMs",Gemini 3.5 Flash,nTR,65.8407,61.4326,70.0871,
+"MATI-1K, API VLMs",Claude Opus 4.7,rF1,71.0854,69.5473,72.5969,"71.1 [69.5, 72.6]"
+"MATI-1K, API VLMs",Claude Opus 4.7,nF1,57.0967,54.5970,59.5443,"57.1 [54.6, 59.5]"
+"MATI-1K, API VLMs",Claude Opus 4.7,EM,13.4000,10.7661,16.1515,"13.4 [10.8, 16.2]"
+"MATI-1K, API VLMs",Claude Opus 4.7,MiF1,71.1644,69.6376,72.6879,
+"MATI-1K, API VLMs",Claude Opus 4.7,Parse,100.0000,100.0000,100.0000,
+"MATI-1K, API VLMs",Claude Opus 4.7,rHA,68.1000,65.3281,70.8572,
+"MATI-1K, API VLMs",Claude Opus 4.7,nHA,57.8544,53.9766,61.6628,
+"MATI-1K, API VLMs",Claude Opus 4.7,rRI,76.6000,75.3074,77.9306,
+"MATI-1K, API VLMs",Claude Opus 4.7,nRI,7.9000,6.5737,9.3619,
+"MATI-1K, API VLMs",Claude Opus 4.7,rTR,68.3000,65.1593,71.3287,
+"MATI-1K, API VLMs",Claude Opus 4.7,nTR,58.2008,54.0217,62.3417,
+"MATI-1K, API VLMs",GPT-5.5,rF1,69.8207,68.2004,71.4868,"69.8 [68.2, 71.5]"
+"MATI-1K, API VLMs",GPT-5.5,nF1,54.8464,51.9922,57.5842,"54.8 [52.0, 57.6]"
+"MATI-1K, API VLMs",GPT-5.5,EM,13.1000,10.2196,16.1034,"13.1 [10.2, 16.1]"
+"MATI-1K, API VLMs",GPT-5.5,MiF1,70.0886,68.4461,71.7586,
+"MATI-1K, API VLMs",GPT-5.5,Parse,100.0000,100.0000,100.0000,
+"MATI-1K, API VLMs",GPT-5.5,rHA,64.1167,61.1575,67.1019,
+"MATI-1K, API VLMs",GPT-5.5,nHA,51.8611,47.4259,56.2061,
+"MATI-1K, API VLMs",GPT-5.5,rRI,75.3333,73.5423,77.1467,
+"MATI-1K, API VLMs",GPT-5.5,nRI,6.5500,5.4908,7.6690,
+"MATI-1K, API VLMs",GPT-5.5,rTR,66.9000,63.6809,70.1052,
+"MATI-1K, API VLMs",GPT-5.5,nTR,55.6093,51.0792,60.0312,
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,rF1,63.2688,61.5948,64.9401,"63.3 [61.6, 64.9]"
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,nF1,45.4790,42.7750,48.1517,"45.5 [42.8, 48.2]"
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,EM,6.3000,4.4355,8.3503,"6.3 [4.4, 8.4]"
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,MiF1,63.2982,61.6133,64.9810,
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,Parse,97.1000,95.9391,98.1577,
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,rHA,58.1100,54.9901,61.2268,
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,nHA,44.4249,40.0108,48.7674,
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,rRI,73.1333,71.6617,74.6000,
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,nRI,6.6000,5.5227,7.7352,
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,rTR,57.0667,53.6351,60.4147,
+"MATI-1K, API VLMs",Gemini 3.1 Flash-Lite,nTR,42.7388,38.0932,47.4094,
+"MATI-1K, API VLMs",Qwen3.6-Plus,rF1,58.8612,57.2048,60.4833,"58.9 [57.2, 60.5]"
+"MATI-1K, API VLMs",Qwen3.6-Plus,nF1,39.3053,36.9216,41.7348,"39.3 [36.9, 41.7]"
+"MATI-1K, API VLMs",Qwen3.6-Plus,EM,3.9000,2.6157,5.3125,"3.9 [2.6, 5.3]"
+"MATI-1K, API VLMs",Qwen3.6-Plus,MiF1,58.8980,57.2305,60.5189,
+"MATI-1K, API VLMs",Qwen3.6-Plus,Parse,100.0000,100.0000,100.0000,
+"MATI-1K, API VLMs",Qwen3.6-Plus,rHA,52.9500,49.9478,55.9679,
+"MATI-1K, API VLMs",Qwen3.6-Plus,nHA,38.2735,34.3143,42.3003,
+"MATI-1K, API VLMs",Qwen3.6-Plus,rRI,72.2333,70.9514,73.5155,
+"MATI-1K, API VLMs",Qwen3.6-Plus,nRI,6.5000,5.4500,7.6008,
+"MATI-1K, API VLMs",Qwen3.6-Plus,rTR,46.4667,42.9411,49.9035,
+"MATI-1K, API VLMs",Qwen3.6-Plus,nTR,28.7487,23.9552,33.5290,
+"MATI-1K, API VLMs",Qwen3.6-Flash,rF1,55.7685,54.0887,57.4849,"55.8 [54.1, 57.5]"
+"MATI-1K, API VLMs",Qwen3.6-Flash,nF1,34.6013,32.2409,37.0009,"34.6 [32.2, 37.0]"
+"MATI-1K, API VLMs",Qwen3.6-Flash,EM,3.4000,2.0202,4.9689,"3.4 [2.0, 5.0]"
+"MATI-1K, API VLMs",Qwen3.6-Flash,MiF1,55.4089,53.6644,57.1782,
+"MATI-1K, API VLMs",Qwen3.6-Flash,Parse,100.0000,100.0000,100.0000,
+"MATI-1K, API VLMs",Qwen3.6-Flash,rHA,44.8422,41.5665,48.1210,
+"MATI-1K, API VLMs",Qwen3.6-Flash,nHA,27.5875,23.0680,32.0879,
+"MATI-1K, API VLMs",Qwen3.6-Flash,rRI,74.7000,73.4143,76.0211,
+"MATI-1K, API VLMs",Qwen3.6-Flash,nRI,6.4500,5.3870,7.5472,
+"MATI-1K, API VLMs",Qwen3.6-Flash,rTR,43.4089,39.9294,46.9830,
+"MATI-1K, API VLMs",Qwen3.6-Flash,nTR,24.7255,20.2511,29.3673,
+"MATI-1K, API VLMs",GPT-5.4 mini,rF1,46.0917,44.6990,47.5525,"46.1 [44.7, 47.6]"
+"MATI-1K, API VLMs",GPT-5.4 mini,nF1,21.1046,19.1890,23.0459,"21.1 [19.2, 23.0]"
+"MATI-1K, API VLMs",GPT-5.4 mini,EM,1.4000,0.7172,2.1529,"1.4 [0.7, 2.2]"
+"MATI-1K, API VLMs",GPT-5.4 mini,MiF1,45.8878,44.4825,47.3550,
+"MATI-1K, API VLMs",GPT-5.4 mini,Parse,100.0000,100.0000,100.0000,
+"MATI-1K, API VLMs",GPT-5.4 mini,rHA,32.0500,29.0253,35.0645,
+"MATI-1K, API VLMs",GPT-5.4 mini,nHA,10.8146,6.9638,14.7109,
+"MATI-1K, API VLMs",GPT-5.4 mini,rRI,73.2667,72.1025,74.4702,
+"MATI-1K, API VLMs",GPT-5.4 mini,nRI,6.5500,5.4908,7.6690,
+"MATI-1K, API VLMs",GPT-5.4 mini,rTR,28.0000,25.1755,30.9199,
+"MATI-1K, API VLMs",GPT-5.4 mini,nTR,4.8768,1.1350,8.6788,
+"MATI-1K, API VLMs",Claude Haiku 4.5,rF1,45.6060,44.2109,47.0048,"45.6 [44.2, 47.0]"
+"MATI-1K, API VLMs",Claude Haiku 4.5,nF1,20.6814,18.7743,22.4909,"20.7 [18.8, 22.5]"
+"MATI-1K, API VLMs",Claude Haiku 4.5,EM,0.6000,0.1996,1.0902,"0.6 [0.2, 1.1]"
+"MATI-1K, API VLMs",Claude Haiku 4.5,MiF1,45.4123,44.0416,46.8085,
+"MATI-1K, API VLMs",Claude Haiku 4.5,Parse,100.0000,100.0000,100.0000,
+"MATI-1K, API VLMs",Claude Haiku 4.5,rHA,29.2500,26.4506,32.1048,
+"MATI-1K, API VLMs",Claude Haiku 4.5,nHA,6.5755,2.6340,10.4665,
+"MATI-1K, API VLMs",Claude Haiku 4.5,rRI,71.5000,70.1823,72.8543,
+"MATI-1K, API VLMs",Claude Haiku 4.5,nRI,6.6000,5.5556,7.7042,
+"MATI-1K, API VLMs",Claude Haiku 4.5,rTR,32.5000,29.3651,35.6207,
+"MATI-1K, API VLMs",Claude Haiku 4.5,nTR,11.5997,7.7183,15.4436,
+"MATI-1K, open-source reference",InternVL3.5-8B,rF1,49.1393,47.6570,50.6499,"49.1 [47.7, 50.6]"
+"MATI-1K, open-source reference",InternVL3.5-8B,nF1,24.3027,22.0301,26.4693,"24.3 [22.0, 26.5]"
+"MATI-1K, open-source reference",InternVL3.5-8B,EM,1.5000,0.7276,2.3529,"1.5 [0.7, 2.4]"
+"MATI-1K, open-source reference",InternVL3.5-8B,MiF1,49.0365,47.5246,50.5889,
+"MATI-1K, open-source reference",InternVL3.5-8B,Parse,100.0000,100.0000,100.0000,
+"MATI-1K, open-source reference",InternVL3.5-8B,rHA,29.3663,26.3372,32.5056,
+"MATI-1K, open-source reference",InternVL3.5-8B,nHA,9.3355,5.8018,12.8956,
+"MATI-1K, open-source reference",InternVL3.5-8B,rRI,76.7333,75.4438,78.0516,
+"MATI-1K, open-source reference",InternVL3.5-8B,nRI,6.7000,5.4990,7.9815,
+"MATI-1K, open-source reference",InternVL3.5-8B,rTR,29.8311,26.8601,32.8593,
+"MATI-1K, open-source reference",InternVL3.5-8B,nTR,9.4379,5.6098,13.3315,
+"MATI-1K, open-source reference",Qwen3-VL-8B,rF1,48.5052,46.7651,50.2460,"48.5 [46.8, 50.2]"
+"MATI-1K, open-source reference",Qwen3-VL-8B,nF1,19.3117,17.0494,21.6233,"19.3 [17.0, 21.6]"
+"MATI-1K, open-source reference",Qwen3-VL-8B,EM,1.0000,0.2994,1.8831,"1.0 [0.3, 1.9]"
+"MATI-1K, open-source reference",Qwen3-VL-8B,MiF1,42.8886,40.4661,45.4900,
+"MATI-1K, open-source reference",Qwen3-VL-8B,Parse,98.0000,97.0559,98.8517,
+"MATI-1K, open-source reference",Qwen3-VL-8B,rHA,37.5400,34.8695,40.1780,
+"MATI-1K, open-source reference",Qwen3-VL-8B,nHA,12.8062,9.7426,15.8533,
+"MATI-1K, open-source reference",Qwen3-VL-8B,rRI,73.3333,72.2108,74.5060,
+"MATI-1K, open-source reference",Qwen3-VL-8B,nRI,6.5500,5.5055,7.6541,
+"MATI-1K, open-source reference",Qwen3-VL-8B,rTR,38.2784,34.9848,41.6977,
+"MATI-1K, open-source reference",Qwen3-VL-8B,nTR,17.0045,12.7511,21.3251,
+"MATI-1K, open-source reference",Molmo2-8B,rF1,46.6634,45.1009,48.2351,"46.7 [45.1, 48.2]"
+"MATI-1K, open-source reference",Molmo2-8B,nF1,22.9146,20.9017,24.9216,"22.9 [20.9, 24.9]"
+"MATI-1K, open-source reference",Molmo2-8B,EM,0.8000,0.1024,1.6916,"0.8 [0.1, 1.7]"
+"MATI-1K, open-source reference",Molmo2-8B,MiF1,46.5686,45.0116,48.1395,
+"MATI-1K, open-source reference",Molmo2-8B,Parse,100.0000,100.0000,100.0000,
+"MATI-1K, open-source reference",Molmo2-8B,rHA,27.9167,24.9654,30.8428,
+"MATI-1K, open-source reference",Molmo2-8B,nHA,8.0020,4.6033,11.3727,
+"MATI-1K, open-source reference",Molmo2-8B,rRI,73.5333,72.3857,74.7286,
+"MATI-1K, open-source reference",Molmo2-8B,nRI,6.5500,5.4848,7.6572,
+"MATI-1K, open-source reference",Molmo2-8B,rTR,28.3333,25.1338,31.5790,
+"MATI-1K, open-source reference",Molmo2-8B,nTR,9.1533,5.4018,12.9581,
+"MATI-1K, open-source reference",Gemma3-12B,rF1,46.1292,44.7083,47.5373,"46.1 [44.7, 47.5]"
+"MATI-1K, open-source reference",Gemma3-12B,nF1,16.7409,14.7167,18.7325,"16.7 [14.7, 18.7]"
+"MATI-1K, open-source reference",Gemma3-12B,EM,0.9000,0.3918,1.4970,"0.9 [0.4, 1.5]"
+"MATI-1K, open-source reference",Gemma3-12B,MiF1,45.3296,43.8635,46.7967,
+"MATI-1K, open-source reference",Gemma3-12B,Parse,99.8000,99.4919,100.0000,
+"MATI-1K, open-source reference",Gemma3-12B,rHA,29.2382,26.8125,31.6555,
+"MATI-1K, open-source reference",Gemma3-12B,nHA,4.6551,1.4440,7.7623,
+"MATI-1K, open-source reference",Gemma3-12B,rRI,75.6500,74.2862,77.0248,
+"MATI-1K, open-source reference",Gemma3-12B,nRI,7.6000,6.4140,8.8487,
+"MATI-1K, open-source reference",Gemma3-12B,rTR,29.0102,26.2455,31.7439,
+"MATI-1K, open-source reference",Gemma3-12B,nTR,3.1487,-0.4190,6.6915,
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,rF1,44.8177,43.5005,46.1497,"44.8 [43.5, 46.1]"
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,nF1,17.5722,15.5582,19.5461,"17.6 [15.6, 19.5]"
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,EM,0.1000,0.0000,0.3067,"0.1 [0.0, 0.3]"
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,MiF1,45.1345,43.7425,46.5520,
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,Parse,100.0000,100.0000,100.0000,
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,rHA,25.0903,22.4727,27.7114,
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,nHA,2.9993,0.1897,5.7920,
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,rRI,73.2000,72.0266,74.3797,
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,nRI,6.6500,5.5499,7.7865,
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,rTR,23.6256,20.7049,26.5906,
+"MATI-1K, open-source reference",LLaVA-OV-1.5-8B,nTR,3.4649,0.1013,6.9242,

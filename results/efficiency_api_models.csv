@@ -1,0 +1,9 @@
+model,records,input_tokens,output_tokens,reasoning_tokens,cached_input_tokens,images,rF1,nF1,nF1_paper,sec_per_episode,sec_per_episode_paper,episodes_per_min,episodes_per_min_paper,timed_episodes,timed_seconds,cost_usd,pareto_front_cost,note
+Gemini 3.5 Flash,1000,3778758,81785,362466,7993,2348,71.7311,59.4154,59.4,5.2160,5.22,11.5032,11.50,950,4955.2,9.72,yes,output = visible answer tokens; reasoning = thinking tokens (reported separately by the API)
+Claude Opus 4.7,1000,3002787,64696,0,0,2348,71.0854,57.0967,57.1,3.1028,3.10,19.3373,19.34,950,2947.7,16.63,no,no extended thinking; no prompt caching
+GPT-5.5,1000,2298362,424700,381701,0,2348,69.8207,54.8464,54.8,12.1021,12.10,4.9578,4.96,940,11376.0,25.67,no,"output includes the reasoning tokens; 28 episodes that reached the output limit were rerun with a 2,048-token limit."
+Gemini 3.1 Flash-Lite,1000,3778758,48918,138030,,2348,63.2688,45.4790,45.5,4.7775,4.78,12.5589,12.56,950,4538.6,1.23,yes,output = visible answer tokens; reasoning = thinking tokens (reported separately by the API)
+Qwen3.6-Plus,1000,2219400,61758,0,,2348,58.8612,39.3053,39.3,3.9738,3.97,15.0990,15.10,950,3775.1,1.30,no,"input includes 999,800 image tokens; thinking disabled; the API reports no cached tokens"
+Qwen3.6-Flash,1000,2219400,80536,0,,2348,55.7685,34.6013,34.6,3.0760,3.08,19.5061,19.51,950,2922.2,0.68,yes,"input includes 999,800 image tokens; thinking disabled; the API reports no cached tokens"
+GPT-5.4 mini,1000,2298362,40554,0,0,2348,46.0917,21.1046,21.1,1.4319,1.43,41.9036,41.90,945,1353.1,1.91,no,output includes the reasoning tokens
+Claude Haiku 4.5,1000,2683204,63157,0,0,2348,45.6060,20.6814,20.7,3.1314,3.13,19.1606,19.16,950,2974.9,3.00,no,no extended thinking; no prompt caching

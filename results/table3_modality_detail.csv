@@ -1,0 +1,130 @@
+scope,setting,model,units,rF1,nF1
+Overall,Full,InternVL3.5-8B,8824,48.9684,23.6035
+Overall,Full,LLaVA-OV-1.5-8B,8824,44.8445,17.2380
+Overall,Full,Molmo2-8B,8824,46.6853,22.7194
+Overall,Full,Qwen3-VL-8B,8824,48.1432,18.5614
+Overall,Image,InternVL3.5-8B,8824,49.5088,19.2992
+Overall,Image,LLaVA-OV-1.5-8B,8824,42.7819,12.4635
+Overall,Image,Molmo2-8B,8824,46.6077,19.5141
+Overall,Image,Qwen3-VL-8B,8824,48.7862,19.0964
+Overall,Text,InternVL3.5-8B,8824,46.8767,16.9714
+Overall,Text,LLaVA-OV-1.5-8B,8824,43.0184,12.8912
+Overall,Text,Molmo2-8B,8824,42.7456,13.8522
+Overall,Text,Qwen3-VL-8B,8824,40.7055,5.4398
+HA,Full,InternVL3.5-8B,8824,28.7930,7.0515
+HA,Full,LLaVA-OV-1.5-8B,8824,24.9844,2.6494
+HA,Full,Molmo2-8B,8824,28.8554,9.0628
+HA,Full,Qwen3-VL-8B,8824,38.0512,13.6629
+HA,Image,InternVL3.5-8B,8824,34.7952,10.2660
+HA,Image,LLaVA-OV-1.5-8B,8824,30.2898,3.6308
+HA,Image,Molmo2-8B,8824,35.4562,11.5879
+HA,Image,Qwen3-VL-8B,8824,41.0735,16.7439
+HA,Text,InternVL3.5-8B,8824,22.7060,-0.0427
+HA,Text,LLaVA-OV-1.5-8B,8824,23.7657,0.1332
+HA,Text,Molmo2-8B,8824,24.7399,-0.1491
+HA,Text,Qwen3-VL-8B,8824,28.7071,0.1941
+RI,Full,InternVL3.5-8B,8824,76.9092,4.3971
+RI,Full,LLaVA-OV-1.5-8B,8824,73.5796,4.2600
+RI,Full,Molmo2-8B,8824,73.5834,4.1761
+RI,Full,Qwen3-VL-8B,8824,73.2736,4.1534
+RI,Image,InternVL3.5-8B,8824,75.0015,4.0515
+RI,Image,LLaVA-OV-1.5-8B,8824,66.2681,3.6888
+RI,Image,Molmo2-8B,8824,69.2638,4.0854
+RI,Image,Qwen3-VL-8B,8824,64.7061,3.4338
+RI,Text,InternVL3.5-8B,8824,77.6235,5.2380
+RI,Text,LLaVA-OV-1.5-8B,8824,73.2944,4.2124
+RI,Text,Molmo2-8B,8824,72.8128,4.2146
+RI,Text,Qwen3-VL-8B,8824,73.8384,4.1070
+TR,Full,InternVL3.5-8B,8824,29.8159,10.1589
+TR,Full,LLaVA-OV-1.5-8B,8824,23.5978,2.9516
+TR,Full,Molmo2-8B,8824,27.5140,8.1316
+TR,Full,Qwen3-VL-8B,8824,36.9013,15.0901
+TR,Image,InternVL3.5-8B,8824,36.5228,12.1861
+TR,Image,LLaVA-OV-1.5-8B,8824,28.4403,5.0946
+TR,Image,Molmo2-8B,8824,31.9175,11.5987
+TR,Image,Qwen3-VL-8B,8824,40.5892,19.2373
+TR,Text,InternVL3.5-8B,8824,21.6811,-0.4866
+TR,Text,LLaVA-OV-1.5-8B,8824,24.0713,0.3909
+TR,Text,Molmo2-8B,8824,22.6567,0.3864
+TR,Text,Qwen3-VL-8B,8824,27.0484,0.4162
+<=10,Full,InternVL3.5-8B,3400,58.8465,15.0501
+<=10,Full,LLaVA-OV-1.5-8B,3400,54.8512,5.0598
+<=10,Full,Molmo2-8B,3400,56.9911,16.3170
+<=10,Full,Qwen3-VL-8B,3400,60.1661,10.2638
+<=10,Image,InternVL3.5-8B,3400,62.8378,11.4729
+<=10,Image,LLaVA-OV-1.5-8B,3400,54.8436,2.9521
+<=10,Image,Molmo2-8B,3400,58.3943,13.0007
+<=10,Image,Qwen3-VL-8B,3400,61.0901,9.7045
+<=10,Text,InternVL3.5-8B,3400,55.7691,0.3819
+<=10,Text,LLaVA-OV-1.5-8B,3400,54.3288,1.4459
+<=10,Text,Molmo2-8B,3400,53.2364,2.2272
+<=10,Text,Qwen3-VL-8B,3400,54.2870,-3.0978
+11-15,Full,InternVL3.5-8B,1412,47.4097,22.2018
+11-15,Full,LLaVA-OV-1.5-8B,1412,42.5877,16.6899
+11-15,Full,Molmo2-8B,1412,45.7210,22.1152
+11-15,Full,Qwen3-VL-8B,1412,48.1867,20.9259
+11-15,Image,InternVL3.5-8B,1412,48.6774,19.6490
+11-15,Image,LLaVA-OV-1.5-8B,1412,42.5247,13.4577
+11-15,Image,Molmo2-8B,1412,46.8237,20.3909
+11-15,Image,Qwen3-VL-8B,1412,48.3349,21.7062
+11-15,Text,InternVL3.5-8B,1412,43.4904,17.6660
+11-15,Text,LLaVA-OV-1.5-8B,1412,41.8168,13.5489
+11-15,Text,Molmo2-8B,1412,41.3281,15.1026
+11-15,Text,Qwen3-VL-8B,1412,41.9160,9.7002
+16-25,Full,InternVL3.5-8B,1794,43.6144,30.0103
+16-25,Full,LLaVA-OV-1.5-8B,1794,38.6948,25.2250
+16-25,Full,Molmo2-8B,1794,40.5820,26.7436
+16-25,Full,Qwen3-VL-8B,1794,43.4822,26.2695
+16-25,Image,InternVL3.5-8B,1794,42.6824,24.7466
+16-25,Image,LLaVA-OV-1.5-8B,1794,37.0986,19.9115
+16-25,Image,Molmo2-8B,1794,41.1273,24.9398
+16-25,Image,Qwen3-VL-8B,1794,43.8845,27.3974
+16-25,Text,InternVL3.5-8B,1794,39.4508,24.8065
+16-25,Text,LLaVA-OV-1.5-8B,1794,36.4007,20.2215
+16-25,Text,Molmo2-8B,1794,36.6345,20.9387
+16-25,Text,Qwen3-VL-8B,1794,34.3013,11.3537
+>=26,Full,InternVL3.5-8B,2218,39.1490,32.4253
+>=26,Full,LLaVA-OV-1.5-8B,2218,35.9158,29.7946
+>=26,Full,Molmo2-8B,2218,36.4379,29.6634
+>=26,Full,Qwen3-VL-8B,2218,33.4554,23.5411
+>=26,Image,InternVL3.5-8B,2218,35.1275,26.6676
+>=26,Image,LLaVA-OV-1.5-8B,2218,29.0532,20.3866
+>=26,Image,Molmo2-8B,2218,32.8352,24.5517
+>=26,Image,Qwen3-VL-8B,2218,34.1775,25.1178
+>=26,Text,InternVL3.5-8B,2218,41.4076,35.6220
+>=26,Text,LLaVA-OV-1.5-8B,2218,31.7981,24.0881
+>=26,Text,Molmo2-8B,2218,32.5095,25.1445
+>=26,Text,Qwen3-VL-8B,2218,24.2957,11.0316
+domain Aircraft,Full,Mean of 4 models,84,46.5945,22.9531
+domain Aircraft,Image,Mean of 4 models,84,49.9425,25.8146
+domain Aircraft,Text,Mean of 4 models,84,41.3280,13.6167
+domain Butterfly,Full,Mean of 4 models,216,40.4665,22.0154
+domain Butterfly,Image,Mean of 4 models,216,41.7004,16.4013
+domain Butterfly,Text,Mean of 4 models,216,40.4619,22.6228
+domain Cars1000,Full,Mean of 4 models,2034,46.5019,26.7314
+domain Cars1000,Image,Mean of 4 models,2034,46.0589,25.6866
+domain Cars1000,Text,Mean of 4 models,2034,40.2141,18.3037
+domain CompCars,Full,Mean of 4 models,1584,40.3678,20.5884
+domain CompCars,Image,Mean of 4 models,1584,38.3579,16.8864
+domain CompCars,Text,Mean of 4 models,1584,38.0999,16.6354
+domain CUB,Full,Mean of 4 models,888,56.5368,19.1829
+domain CUB,Image,Mean of 4 models,888,58.0732,17.5481
+domain CUB,Text,Mean of 4 models,888,50.5443,2.8960
+domain Dog,Full,Mean of 4 models,154,40.9140,30.9935
+domain Dog,Image,Mean of 4 models,154,45.0316,33.4695
+domain Dog,Text,Mean of 4 models,154,33.4778,20.9039
+domain Fashion,Full,Mean of 4 models,72,57.9303,28.0835
+domain Fashion,Image,Mean of 4 models,72,49.8074,10.5260
+domain Fashion,Text,Mean of 4 models,72,51.0964,17.1287
+domain Fish,Full,Mean of 4 models,320,36.8916,20.4716
+domain Fish,Image,Mean of 4 models,320,35.9707,14.6802
+domain Fish,Text,Mean of 4 models,320,38.9453,22.2248
+domain LeafSnap,Full,Mean of 4 models,840,51.1091,9.1433
+domain LeafSnap,Image,Mean of 4 models,840,52.3477,5.1101
+domain LeafSnap,Text,Mean of 4 models,840,50.7306,1.5553
+domain NABirds,Full,Mean of 4 models,1480,46.1546,25.0683
+domain NABirds,Image,Mean of 4 models,1480,45.0841,21.7845
+domain NABirds,Text,Mean of 4 models,1480,40.2741,14.0165
+domain PlantNet300K,Full,Mean of 4 models,1152,53.1584,10.7055
+domain PlantNet300K,Image,Mean of 4 models,1152,53.8978,6.7808
+domain PlantNet300K,Text,Mean of 4 models,1152,51.7752,2.2895

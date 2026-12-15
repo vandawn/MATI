@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use MATI, please cite the paper below."
+title: "MATI: Multimodal Abduction-to-Transfer through Induction"
+type: dataset
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/vandawn/MATI"
+authors:
+  - family-names: Wang
+    given-names: Ruofan
+  - family-names: Huang
+    given-names: Zijian
+  - family-names: Zheng
+    given-names: Xianda
+  - family-names: Cheng
+    given-names: Jian
+  - family-names: Su
+    given-names: Yuchen
+  - family-names: Wang
+    given-names: Qiqi
+  - family-names: Amor
+    given-names: Robert
+  - family-names: Zhao
+    given-names: Kaiqi
+  - family-names: Chiang
+    given-names: Meng-Fen
+preferred-citation:
+  type: conference-paper
+  title: "Decoupling Search-Space Bias in Multimodal Abduction-to-Transfer"
+  authors:
+    - family-names: Wang
+      given-names: Ruofan
+    - family-names: Huang
+      given-names: Zijian
+    - family-names: Zheng
+      given-names: Xianda
+    - family-names: Cheng
+      given-names: Jian
+    - family-names: Su
+      given-names: Yuchen
+    - family-names: Wang
+      given-names: Qiqi
+    - family-names: Amor
+      given-names: Robert
+    - family-names: Zhao
+      given-names: Kaiqi
+    - family-names: Chiang
+      given-names: Meng-Fen
+  collection-title: "Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD '27)"
+  conference:
+    name: "KDD 2027"
+    city: "San Jose, CA"
+    country: US
+    date-start: "2027-08-01"
+    date-end: "2027-08-05"
+  publisher:
+    name: ACM
+  year: 2027
+  doi: "10.1145/3862868.3871543"

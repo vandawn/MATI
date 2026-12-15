@@ -1,0 +1,69 @@
+model,hf_repo,blob_hash,hash_type,downloaded
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,05ad2d08ce71963121c9b03f1d9ec5d7641052f4b23c6c12b80d71065eb8e98e,sha256 (LFS file),2026-05-06
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,3820ffe8d8d6477f6fe8d614ef3c87abb264ee39accebf43a1507b970d80946f,sha256 (LFS file),2026-05-06
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,3825e3f4302f4d2f7d76aa7430d2ce0864fde6b9e540a5806bf0d8e38e4d9f47,sha256 (LFS file),2026-05-06
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,431ca56535c8781944ce3801f5eb61c45531e853ecc5846d936ebaf4761b764f,sha256 (LFS file),2026-05-06
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,7bb37933d2d86e4ceaabcc6540be989658f238e9,git blob sha1 (small file),2026-05-06
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,82f05620d1f718a90c362b221d6a184ff1a0f53301d706882d3df49695fa1974,sha256 (LFS file),2026-05-06
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,aded5a4d1d5e22dbd8b6f79266b6eb88c840411b09527c53917a1419ace22e2f,sha256 (LFS file),2026-05-06
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,b64f2289871261fdd1abbd3b78bcd66011b341de3dc8eeb2ed1a473ee7c8d95c,sha256 (LFS file),2026-05-06
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,e45b6c9998c77ee5a6577f9f47bc76416c1d4d387169e50c4c9d3134ea51b13b,sha256 (LFS file),2026-05-06
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,fb91da8cb01ff4de3eef0eab1c3e769a734b3a1aafc61734068638a0d6c86934,sha256 (LFS file),2026-05-06
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,1081bacf1af7c7c6de4a585ce02cd0fd34e382da,git blob sha1 (small file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0,git blob sha1 (small file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,29e925092dee9f14278c53e7e7d876cea8a997bc,git blob sha1 (small file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,2ea84a437d448ff71b08df68fdd949d5cc4ebb64,git blob sha1 (small file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe,git blob sha1 (small file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,4783fe10ac3adce15ac8f358ef5462739852c569,git blob sha1 (small file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,54f22e8b3168f8dc962fac0d313607ebf52a12b433d4cf3098a0d82d9f042940,sha256 (LFS file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,6b9dfbc930e505402ae9d7e5091a9d7d656cda5f34614f01cfe70bfb0cca27cb,sha256 (LFS file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,ad09c74d3c13ee29b5d0d84548fd8a3424a651564eaccd519946c296e59c557f,sha256 (LFS file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,b7f68f12031a25c81d72d46a284fe9e1daa448b8,git blob sha1 (small file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,c6cc1014128b19d1fc46b1d30a23e3b1d35db421,git blob sha1 (small file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,d3d3763207692c78780f4bf42d4dadf49a5c8012,git blob sha1 (small file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,d8bb44b4ff303fe76fe9e894022fb3dc71b15a2e716592790fe0e3c3e60478fa,sha256 (LFS file),2026-05-13
+Qwen3-VL-32B,Qwen/Qwen3-VL-32B-Instruct,fc993c8a0e2a5b0570f383e1a95dc3a1281d1b224b6f3ee908f4827941e1dfc2,sha256 (LFS file),2026-05-13
+Gemma3-27B,google/gemma-3-27b-it,0497dda2b32df5d583caaffae35a96f3524a1e4305b850f4b1ce2e60fc354fe4,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,11752a47dd94ad115fc842aca7d446ccfab0ff76,git blob sha1 (small file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,1a6193244714d3d78be48666cb02cdbfac62ad86,git blob sha1 (small file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,37a4c871d263a349f50e4a313db3e72164950702,git blob sha1 (small file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,453c7966d4b5d0b4a317c585989f64c58c2a6bf0,git blob sha1 (small file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,4a2de7fa772158381c7569a5699cadb9da3b06d92b802f54ac1c09f4a2c2e594,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,4da0290139f018bdea488b556c136d0f0ca4506fe5f5555cd97c0f6f2e886add,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,61f4d0c537a889d474396c6fb21ebb90946a64d70345403d47627ecb559e8e91,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,7171ed512e46c90cb579a58f66851bad09b028220422ceb1ae85080ab4ffb958,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,719b0cd0d7a373a400b0c119ee0e051f41ea88d9,git blob sha1 (small file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,7bdd14f0eaec30c8d2c56bc9d543587676e19c0f,git blob sha1 (small file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,85edb4d608406373b4bba267cf7438234773c316,git blob sha1 (small file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,9061b71b9cc82e187bd72c8f4594c5c1d900b0bc98c416d72902209514cf8ac4,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,91ae339063266e0c12da89af8aa0cfdb3f9dc9bb1b4b2678863793a28026dbe7,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,9fb9667695749e55d808f407d78f18f80bd8ff999175c2c480cad7075ff5b2cf,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,b1e00fc184f61b698181821169c6374cd5813e5c,git blob sha1 (small file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,bf17dbadf9c7cd696e4768639601c3300ea659e49f018000956078cefd475cdf,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,c12b9d629d07b4583e19a467713f92b5c1ae8c9d7ef11faf1bdb91c4c7b59efc,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,d651ceb24678d80796a36f9a026f7178631b44e9d86f6f87e52093d915f702ad,sha256 (LFS file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,e17bde03d42feda32d1abfca6d3b598b9a020df7,git blob sha1 (small file),2026-05-14
+Gemma3-27B,google/gemma-3-27b-it,ebf2e19c3385d4b342e1517639293fe093ad793f41895862713e38603635c769,sha256 (LFS file),2026-05-14
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,02a36fb5d7b0574dc4c8da545089aac85b14a7972908293c11a63eca8ef46c0e,sha256 (LFS file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,2d7d9a865868c5f05d8e44b6218f43401a0456d875429d32fa5f947d5ca01a67,sha256 (LFS file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,4669db7aaac38b24b764a7851e9f8e6a193f96f7,git blob sha1 (small file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,472780e31b22135a80dc7721cc0ab5665cf7cfc2348755816a2404484abe17dc,sha256 (LFS file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,4bd5222947172917d6a7770e47e797f3253c669a,git blob sha1 (small file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,6f43c1fabc73af13375a3b0c264656711228cd4a,git blob sha1 (small file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,744351d7d54cdf11b24361600eff7c66c49a8a69,git blob sha1 (small file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,754adb1891a73bab3f53b94218e6665ec7fc583c,git blob sha1 (small file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,9201eb56fd7d71e2e8dbc6ff7f856e81c6eddb5b4eb12e9acc760576b668948c,sha256 (LFS file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,a782b2f1cdab4d0bacb2dc0f85d02c4b1e31f0bd,git blob sha1 (small file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,a8248781bae1eb41389a649fbaf4f580aa40c814,git blob sha1 (small file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,bd0744cd0d0992372bce023bbebdda02ebf26040,git blob sha1 (small file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,cf4389fee314605f3b5f75c77f54ce5da9f15cf3,git blob sha1 (small file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,d84663b8bd0a737e3299f3d2b4be2fe3cd2a0333,git blob sha1 (small file),2026-05-13
+LLaVA-Next-Mistral-7B,llava-hf/llava-v1.6-mistral-7b-hf,dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055,sha256 (LFS file),2026-05-13
+Mistral-Small-3.2,mistralai/Mistral-Small-3.2-24B-Instruct-2506,2cc4cc283a4bf3820f77ddb73bef3128b7159057c240b94a72b663d97af86f89,sha256 (LFS file),2026-05-13
+Mistral-Small-3.2,mistralai/Mistral-Small-3.2-24B-Instruct-2506,5d14022fd56f8ef7a703afca06d5c74ecd9f8a3b,git blob sha1 (small file),2026-05-13
+Mistral-Small-3.2,mistralai/Mistral-Small-3.2-24B-Instruct-2506,6e2501687ccd0e1f30f36319eaf2b46958b897811e246cd8eb5d385b9e3de7d1,sha256 (LFS file),2026-05-13
+Mistral-Small-3.2,mistralai/Mistral-Small-3.2-24B-Instruct-2506,786d10ba172eb033ce576f199e13cd65c3a8d905,git blob sha1 (small file),2026-05-13
+Mistral-Small-3.2,mistralai/Mistral-Small-3.2-24B-Instruct-2506,ba80d5d1ebf33f2b8e7ad064f7a0c05057af7ab0,git blob sha1 (small file),2026-05-13
+Mistral-Small-3.2,mistralai/Mistral-Small-3.2-24B-Instruct-2506,c8d12958a1c6d6de8f6539883802e6e1a7bcac6a,git blob sha1 (small file),2026-05-13

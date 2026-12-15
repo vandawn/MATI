@@ -1,0 +1,25 @@
+section,model,quantity,value,paper,episodes,unit,note
+Table 7,Qwen3-VL-8B,"(a) TR, correct labels",27.1499,+27.1,1000,nF1 points,
+Table 7,Qwen3-VL-8B,"(a) TR, wrong labels",-21.7179,-21.7,1000,nF1 points,
+Table 7,Qwen3-VL-8B,"(b) TR, HA fully correct",7.9070,+7.9,268,nF1 points,
+Table 7,Qwen3-VL-8B,"(b) TR, HA not fully correct",-8.3133,-8.3,732,nF1 points,
+Table 7,Qwen3-VL-8B,"RI, largest |change| over (a) and (b)",0.0000,≤ 0.2,1000,nF1 points,"changes: (a) correct 0.0000, (a) wrong 0.0000, (b) HA correct 0.0000, (b) HA not correct 0.0000"
+Table 7,Molmo2-8B,"(a) TR, correct labels",27.9555,+28.0,1000,nF1 points,
+Table 7,Molmo2-8B,"(a) TR, wrong labels",-23.4597,-23.5,1000,nF1 points,
+Table 7,Molmo2-8B,"(b) TR, HA fully correct",6.5938,+6.6,236,nF1 points,
+Table 7,Molmo2-8B,"(b) TR, HA not fully correct",-11.6335,-11.6,764,nF1 points,
+Table 7,Molmo2-8B,"RI, largest |change| over (a) and (b)",0.0500,≤ 0.5,1000,nF1 points,"changes: (a) correct -0.0500, (a) wrong -0.0500, (b) HA correct 0.0000, (b) HA not correct 0.0000"
+Table 7,Gemma3-12B,"(a) TR, correct labels",10.9144,+10.9,1000,nF1 points,
+Table 7,Gemma3-12B,"(a) TR, wrong labels",-4.5987,-4.6,1000,nF1 points,
+Table 7,Gemma3-12B,"(b) TR, HA fully correct",6.1620,+6.2,261,nF1 points,
+Table 7,Gemma3-12B,"(b) TR, HA not fully correct",-7.1736,-7.2,739,nF1 points,
+Table 7,Gemma3-12B,"RI, largest |change| over (a) and (b)",0.1000,≤ 0.8,1000,nF1 points,"changes: (a) correct 0.1000, (a) wrong 0.0000, (b) HA correct 0.0000, (b) HA not correct 0.0000"
+C.1,Qwen3-VL-8B,episodes with HA wrong but RI exact,190,190,1000,count,
+C.1,Qwen3-VL-8B,RI exact match when HA is fully correct,20.7207,20.7,1000,%,
+C.1,Qwen3-VL-8B,RI exact match when HA is not fully correct,21.3723,21.4,1000,%,
+C.1,Qwen3-VL-8B,"RI exact match on single-rule pools, with support property sentences (149 episodes)",99.3289,99.3,1000,%,
+C.1,Qwen3-VL-8B,"RI exact match on single-rule pools, without support property sentences (149 episodes)",79.8658,79.9,1000,%,
+C.1,Molmo2-8B,"RI exact match on single-rule pools, with support property sentences (149 episodes)",100.0000,100.0,1000,%,
+C.1,Molmo2-8B,"RI exact match on single-rule pools, without support property sentences (149 episodes)",64.4295,64.4,1000,%,
+C.1,Gemma3-12B,"RI exact match on single-rule pools, with support property sentences (149 episodes)",95.9732,96.0,1000,%,
+C.1,Gemma3-12B,"RI exact match on single-rule pools, without support property sentences (149 episodes)",87.9195,87.9,1000,%,
