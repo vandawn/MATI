@@ -283,20 +283,6 @@ audit/           human audit annotations (App. A.3) and the script that computes
 tests/           unit tests
 ```
 
-## Known issues
-
-v1.0 contains the data the paper was evaluated on. Known problems were left unchanged:
-- "nan" tokens in some Butterfly-200 texts;
-- duplicate or case-variant leaf names;
-- a few label leaks in fish/notropis texts;
-- image file names that contain the label (never shown to models);
-- images without a bounding box;
-- the Car-1000 placeholder box `[-1, -1, -1, -1]`.
-
-The two fixes made for v1.0 are described in [`CHANGELOG.md`](CHANGELOG.md):
-- the completed MATI-1K stage views;
-- the `prompt` fields replaced by the paper's prompt.
-
 ## License
 
 - **Code:** [MIT](LICENSE).
